@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDo List</title>
+    <link rel="stylesheet" href="./style/style.css">
+</head>
+<body class="body-container">
+    <header>  
+    </header>
+    <main class="main-container">
+        <div class="todo-container">
+            <div class="header-container">
+                    <img src="./image/giyu.jpg" alt="">
+                    <div class="header-container-profile">
+                        <p>Tomioka Giyu</p>
+                        <p>Business Analyst</p>
+                    </div>
+                    <div class="header-container-time">
+                        <div id="defaultDate"></div>
+                        <div id="defaultTime"></div>
+                </div>
+            </div>
+            <h2>ToDo List</h2> 
+            <div class="input-todo">
+                <form id="formList">
+                    <label for="task">Task title </label>
+                    <input type="text" id="inputList" placeholder="What to do?">
+                    <label for="">Deadline</label>
+                    <input type="date" id="dueList">
+                    <label for="">Importance</label>
+                    <select name="" id="selectList">
+                        <option value="High">High</option>
+                        <option value="Medium">Medium</option>
+                        <option value="Low">Low</option>
+                    </select>
+                    <button type="submit" id="buttonAddList">Add Task</button>
+                    <button type="submit" id="buttonDeleteAll">Delete All Task</button>         
+                </form>
+            </div>
+            <div id="alertList" ></div>
+            <div class="active-todo">
+                <div>
+                    <h2>Active Task</h2>
+                </div>
+                <div class="active-todo-filter">
+                    <label for="">Date Filter</label>
+                    <input type="date" id="filterDate">
+                    <button id="filterButton">Find</button>
+                    <button id="resetFilter">Clear</button>
+                </div>
+                <div class="active-todo-task">
+                    <div id="containerList"></div>
+                </div>
+            </div>
+        </div>
+        <div class="second-container">
+            <h2>Completed Task</h2>
+            <div class="complete-todo">
+                <div id="completedList"></div>
+            </div>
+        </div>
+
+    </main>
+    <footer></footer>
+    <script src="./javascript/main.js"></script>
+</body>
+</html>
